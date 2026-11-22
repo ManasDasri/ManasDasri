@@ -33,6 +33,7 @@ Currently exploring Go, Rust and Neural Networks
 
 <p>
   <img src="https://img.shields.io/badge/Python-161B22?style=flat&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/Rust-161B22?style=flat&logo=Rust&logoColor=3776AB" alt="Rust" />
   <img src="https://img.shields.io/badge/C-161B22?style=flat&logo=c&logoColor=00599C" alt="C" />
   <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat&logo=typescript&logoColor=3178C6" alt="TypeScript" />
   <img src="https://img.shields.io/badge/React-161B22?style=flat&logo=react&logoColor=61DAFB" alt="React" />
