@@ -22,9 +22,8 @@ I build AI-ML tools and models, open-source infrastructure, financial models and
 Currently exploring Go, Rust and Neural Networks
 
 * Building **<a href = "https://sprout-devlabs.github.io/sprout-web/">Sprout</a>**, **<a href = "https://flow-study.me/">Flow</a>**, **<a href="https://forme-amber.vercel.app/">Forme</a>**, **<a href = "https://gradientworksai.in/">Gradient Works</a>** and **Atmos**
-* Exploring **Systems Engineering**
+* Exploring **Systems Engineering** and **Operating Systems**
 * Actively competing in hackathons hosted by WeMakeDevs, Kaggle, Hack2Skill, Guidewire and many more
-* Currently working on an operating system from scratch alongside the above projects
 * Writing dev blogs on the intersection of tech, philosophy and finance - **<a href = "https://daily.dev/kenx049">check them out here!</a>**
 
 "Everything is born from change"
