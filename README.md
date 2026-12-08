@@ -1,5 +1,4 @@
 <a href="https://ghfind.com/u/manasdasri?ref=badge"><img src="https://ghfind.com/api/badge/manasdasri" alt="GitHub Roast score badge" /></a>
-<a href="https://gitranks.com/profile/ManasDasri"><img src="https://gitranks.com/badge/user/ManasDasri/tier.svg?scheme=tier&amp;label=DevRank" alt="ManasDasri on GitRanks: DevRank Rookie"></a>
 <table width="100%">
   <tr>
     <td align="left">
