@@ -1,5 +1,3 @@
-<a href="https://ghfind.com/u/manasdasri?ref=badge"><img src="https://ghfind.com/api/badge/manasdasri" alt="GitHub Roast score badge" /></a>
-<table width="100%">
 <a href="https://gitranks.com/profile/ManasDasri"><img src="https://gitranks.com/badge/user/ManasDasri/rank.svg?by=contributions&amp;scheme=classic" alt="ManasDasri on GitRanks: contrib rank #49,739 · top 2%"></a>
 
   <tr>
