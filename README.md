@@ -1,6 +1,6 @@
 <a href="https://ghfind.com/u/manasdasri?ref=badge"><img src="https://ghfind.com/api/badge/manasdasri" alt="GitHub Roast score badge" /></a>
 <table width="100%">
-[![ManasDasri on GitRanks: contrib rank #49,739 · top 2%](https://gitranks.com/badge/user/ManasDasri/rank.svg?by=contributions&scheme=classic)](https://gitranks.com/profile/ManasDasri)
+<a href="https://gitranks.com/profile/ManasDasri"><img src="https://gitranks.com/badge/user/ManasDasri/rank.svg?by=contributions&amp;scheme=classic" alt="ManasDasri on GitRanks: contrib rank #49,739 · top 2%"></a>
 
   <tr>
     <td align="left">
