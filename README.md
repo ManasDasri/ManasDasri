@@ -1,5 +1,6 @@
 <a href="https://gitranks.com/profile/ManasDasri"><img src="https://gitranks.com/badge/user/ManasDasri/rank.svg?by=contributions&amp;scheme=classic" alt="ManasDasri on GitRanks: contrib rank #49,739 · top 2%"></a>
 
+<table>
   <tr>
     <td align="left">
       <strong>engineer // building, breaking and experimenting.
