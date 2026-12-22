@@ -21,7 +21,6 @@ Currently exploring Rust, Go, Neural Networks
 
 * Building **<a href = "https://sprout-devlabs.github.io/sprout-web/">Sprout</a>**, **<a href = "https://flow-study.me/">Flow</a>**, **<a href="https://forme-amber.vercel.app/">Forme</a>**, **<a href = "https://gradientworksai.in/">Gradient Works</a>** and **Atmos**
 * Exploring **Systems Engineering** and **Machine Learning**
-* Writing dev blogs on the intersection of tech, philosophy and finance - **<a href = "https://daily.dev/kenx049">check them out here!</a>**
 
 
 ### Tech Stack
