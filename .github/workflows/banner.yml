@@ -1,0 +1,28 @@
+name: Repaint the banner
+on:
+  schedule:
+    - cron: "32 * * * *" # a new hour starts at :30 UTC in India
+  push:
+    paths: ["banner/**", ".github/workflows/banner.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: banner
+jobs:
+  paint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.15"
+      - run: pip install -q numpy==2.5.5 pillow==13.0.0
+      - name: Paint it and replace the one commit on the banner branch
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          mkdir out && python banner/paint.py out/orbit.svg && cd out
+          git init -q -b banner && git add orbit.svg
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Repaint"
+          git push -qf "https://x-access-token:$GITHUB_TOKEN@github.com/$GITHUB_REPOSITORY" banner
