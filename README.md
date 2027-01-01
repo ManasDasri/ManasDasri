@@ -18,7 +18,7 @@
 I build developer tools, systems software and the occasional ML model. Big fan of <a href="https://www.nyxenn.xyz/writing/you-probably-dont-need-a-server/">not paying for servers</a>.<br>
 Building **<a href = "https://sprout-devlabs.github.io/sprout-web/">Sprout</a>** (codebase maps for you and your AI agent), **<a href = "https://flow-study.me/">Flow</a>**, **<a href="https://forme-amber.vercel.app/">Forme</a>**, **<a href = "https://gradientworksai.in/">Gradient Works</a>** and **<a href="https://atmos.nyxenn.xyz">Atmos</a>**
 
-<br>
+<div><img align="right" height="68" src="https://count.getloli.com/@:ManasDasri?theme=booru-lewd" alt="Profile views"><br></div>
 
 <p>
   <img src="https://img.shields.io/badge/merged_into-8957E5?style=flat" alt="Merged into" />
